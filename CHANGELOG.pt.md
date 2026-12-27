@@ -2,6 +2,13 @@
 
 Os pontos de cada versão aparecem dentro da app depois de atualizar.
 
+## 0.10.0
+- **Fundir** e **dividir** partes da música, e dar-lhes um **nome próprio**: clica no nome da parte (Intro, Refrão…).
+- «Por Rever» avisa quando a Intro tem letra, ou quando é pedida uma parte que não existe, e corrige com um clique.
+- A **importação do Word** segue muito melhor o original: a Intro fica à parte, os refrões em caixa ficam inteiros e no seu lugar, e os interlúdios deixam de contar como estrofes.
+- O tom é reconhecido com mais acerto quando um maior e um menor usam os mesmos acordes.
+- Abrir e fechar uma parte só com acordes já não os junta uns aos outros.
+
 ## 0.9.0
 - O **Modo Culto** substitui o «Ecrã Inteiro»: uma parte de cada vez, em grande, passada para o lado, no computador, no tablet e no telemóvel.
 - **Metrónomo** e **afinador** (voz, guitarra, piano), em «Estudar» e no Modo Culto.

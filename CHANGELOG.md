@@ -2,6 +2,13 @@
 
 The bullets under each version are shown inside the app after an update.
 
+## 0.10.0
+- **Merge** and **split** the parts of a song, and give them a **name of their own**: click the name of the part (Intro, Chorus…).
+- “To Review” says when an intro has words, or when a part that does not exist is called for, and puts it right with one click.
+- **Importing from Word** follows the original much more closely: the intro stands apart, choruses in boxes stay whole and in their place, and interludes no longer count as verses.
+- The key is told more reliably when a major and a minor one use the same chords.
+- Opening and closing a part that only has chords no longer pushes them together.
+
 ## 0.9.0
 - **Worship Mode** takes the place of “Full Screen”: one part at a time, large, passed sideways, on computers, tablets and phones.
 - **Metronome** and **tuner** (voice, guitar, piano), in “Study” and in Worship Mode.
