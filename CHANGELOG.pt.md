@@ -2,6 +2,11 @@
 
 Os pontos de cada versão aparecem dentro da app depois de atualizar.
 
+## 0.12.0
+- **Subir ou descer o tom de uma só parte**: clica no nome dela e em «Subir Meio Tom» ou «Descer Meio Tom».
+- Numa parte escrita só com o nome, como um último refrão mais alto, aparece quanto sobe: «Refrão (+1 tom)». O Modo Culto, o treino e a exportação mostram os acordes certos.
+- Clica num comentário para o mudar ou para o voltar a pôr na letra.
+
 ## 0.11.0
 - **Comentários** para os músicos: pequenos, a cinzento e entre parêntesis. Vêem-se na página, no Modo Culto e no treino; nunca na folha só com a letra nem na projeção. Clica no nome da parte e em «Juntar Comentário».
 - **«O que vem a seguir?»**: para repetir o refrão ou a ponte num sítio, carrega no nome. Fica só a palavra, sem escrever a letra outra vez.

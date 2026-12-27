@@ -2,6 +2,11 @@
 
 The bullets under each version are shown inside the app after an update.
 
+## 0.12.0
+- **Raise or lower the key of one part only**: click its name, then “Half a Tone Up” or “Half a Tone Down”.
+- A part written by name alone, such as a last, higher chorus, says how far it goes: “Chorus (+1 tone)”. Worship Mode, practice and exports show the right chords.
+- Click a comment to change it or to make it words again.
+
 ## 0.11.0
 - **Comments** for the musicians: small, grey and between brackets. Seen on the page, in Worship Mode and in practice; never on the words-only page nor on the projection. Click the name of the part, then “Add a Comment”.
 - **“What comes next?”**: to repeat the chorus or the bridge somewhere, press its name. Only the word is written, not the lyrics again.
