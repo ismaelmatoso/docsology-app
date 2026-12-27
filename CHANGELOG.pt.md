@@ -2,6 +2,13 @@
 
 Os pontos de cada versão aparecem dentro da app depois de atualizar.
 
+## 0.11.0
+- **Comentários** para os músicos: pequenos, a cinzento e entre parêntesis. Vêem-se na página, no Modo Culto e no treino; nunca na folha só com a letra nem na projeção. Clica no nome da parte e em «Juntar Comentário».
+- **«O que vem a seguir?»**: para repetir o refrão ou a ponte num sítio, carrega no nome. Fica só a palavra, sem escrever a letra outra vez.
+- «Por Rever» reconhece indicações escritas no meio da letra e passa-as a comentário com um clique.
+- Ao importar do Word, as frases pequenas em itálico cinzento entram logo como comentários.
+- Partes com nome próprio (Medley, Refrão Final…) são repetidas no sítio certo ao treinar, no Modo Culto e ao exportar.
+
 ## 0.10.0
 - **Fundir** e **dividir** partes da música, e dar-lhes um **nome próprio**: clica no nome da parte (Intro, Refrão…).
 - «Por Rever» avisa quando a Intro tem letra, ou quando é pedida uma parte que não existe, e corrige com um clique.

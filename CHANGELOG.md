@@ -2,6 +2,13 @@
 
 The bullets under each version are shown inside the app after an update.
 
+## 0.11.0
+- **Comments** for the musicians: small, grey and between brackets. Seen on the page, in Worship Mode and in practice; never on the words-only page nor on the projection. Click the name of the part, then “Add a Comment”.
+- **“What comes next?”**: to repeat the chorus or the bridge somewhere, press its name. Only the word is written, not the lyrics again.
+- “To Review” recognises directions written among the words and turns them into comments with one click.
+- When importing from Word, small sentences in grey italics come in as comments.
+- Parts with a name of their own (Medley, Final Chorus…) are repeated in the right place in practice, in Worship Mode and when exporting.
+
 ## 0.10.0
 - **Merge** and **split** the parts of a song, and give them a **name of their own**: click the name of the part (Intro, Chorus…).
 - “To Review” says when an intro has words, or when a part that does not exist is called for, and puts it right with one click.
