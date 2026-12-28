@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DOCSology: terms of use</title>
+<meta name="description" content="The terms for using DOCSology.">
+<link rel="icon" href="icon.png">
+<style>:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#000;color:#c9cfd0;font:17px/1.6 system-ui,"Segoe UI",sans-serif;overflow-wrap:break-word}main{max-width:720px;margin:0 auto;padding:24px 18px 64px}header{display:flex;align-items:center;gap:14px;margin-bottom:28px}header img{width:48px;height:48px}header strong{flex:1;font-size:20px;color:#dfe4e4}h1{font-size:32px;line-height:1.15;margin:0 0 14px;color:#dfe4e4}h2{font-size:20px;margin:30px 0 8px;color:#dfe4e4}p,ul{margin:0 0 14px}ul{padding-left:22px}li{margin-bottom:6px}a{color:#7cc3cf}button,a.go{font:inherit;min-height:44px;padding:9px 16px;border-radius:8px;border:1px solid #3a4346;background:none;color:#c9cfd0;cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}a.go{background:#0c3a42;border-color:#0c3a42;color:#dfe4e4;margin:0 8px 10px 0}:focus-visible{outline:2px solid #5fa9b5;outline-offset:2px}footer{margin-top:40px;padding-top:16px;border-top:1px solid #23292b;color:#8d9799}.one [lang]:not(.on){display:none}article+article{margin-top:60px}.one article+article{margin-top:0}</style>
+</head>
+<body>
+<main>
+<header><img src="icon.png" alt=""><strong>DOCSology</strong><button id="lang" type="button" hidden></button></header>
+<article lang="en">
+<h1>Terms of use</h1>
+<p>In force since 28 December 2026.</p>
+<ul>
+<li><strong>Free to use.</strong> DOCSology costs nothing. What you may do with the program itself is in the <a href="https://github.com/ismaelmatoso/docsology-app/blob/main/LICENSE">licence</a> that comes with it.</li>
+<li><strong>Your songs are your responsibility.</strong> The program comes with no songs. Make sure your church may use, copy and share those it puts in, and has any licence they need.</li>
+<li><strong>Your group is your responsibility.</strong> Whoever starts a group decides who comes in. An invitation works like a key: send it only to the person it was made for.</li>
+<li><strong>Keep copies.</strong> The program makes safety copies, but it is provided as it is, without any guarantee, as far as the law allows. Keep a copy of what you cannot lose.</li>
+<li><strong>Google.</strong> Shared songbooks use Google Drive, and Google’s own terms apply there. DOCSology is not made or endorsed by Google.</li>
+</ul>
+<p>If these terms change, the new ones appear here with their date. See also the <a href="privacy.html">privacy policy</a>.</p>
+</article>
+<article lang="pt">
+<h1>Termos de utilização</h1>
+<p>Em vigor desde 28 de dezembro de 2026.</p>
+<ul>
+<li><strong>Gratuito.</strong> O DOCSology não custa nada. O que podes fazer com o próprio programa está na <a href="https://github.com/ismaelmatoso/docsology-app/blob/main/LICENSE">licença</a> que o acompanha.</li>
+<li><strong>As músicas são da tua responsabilidade.</strong> O programa não traz músicas. Confirma que a tua igreja pode usar, copiar e partilhar as que lá puser, e que tem as licenças necessárias.</li>
+<li><strong>O grupo é da tua responsabilidade.</strong> Quem cria um grupo decide quem entra. Um convite é como uma chave: envia-o só à pessoa para quem foi feito.</li>
+<li><strong>Guarda cópias.</strong> O programa faz cópias de segurança, mas é fornecido tal como está, sem garantias, até onde a lei o permite. Guarda uma cópia do que não podes perder.</li>
+<li><strong>Google.</strong> Os repertórios em grupo usam o Google Drive, onde valem os termos da própria Google. O DOCSology não é feito nem recomendado pela Google.</li>
+</ul>
+<p>Se estes termos mudarem, os novos aparecem aqui com a data. Vê também a <a href="privacy.html">política de privacidade</a>.</p>
+</article>
+<footer><span lang="en"><a href="about.html">About</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="./">Open DOCSology</a></span><span lang="pt"><a href="about.html">Sobre</a> · <a href="privacy.html">Privacidade</a> · <a href="terms.html">Termos</a> · <a href="./">Abrir o DOCSology</a></span></footer>
+</main>
+<script>const root=document.documentElement,b=document.getElementById('lang');let now=/^pt/i.test(navigator.language)?'pt':'en';const show=()=>{root.lang=now;root.classList.add('one');for(const x of document.querySelectorAll('body [lang]'))x.classList.toggle('on',x.lang===now);b.textContent=now==='pt'?'English':'Português'};b.hidden=false;b.onclick=()=>{now=now==='pt'?'en':'pt';show()};show();</script>
+</body>
+</html>

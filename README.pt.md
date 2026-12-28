@@ -40,7 +40,7 @@ Abre uma vez [a página do programa](https://ismaelmatoso.github.io/docsology-ap
 
 **Ajuda** responde às perguntas mais comuns e tem uma **Visita Guiada** com músicas de exemplo.
 
-Tudo funciona sem internet. Só é usada quando carregas em **Procurar Vídeo**, **Ver Vídeo**, **Procurar Online** ou **Confirmar Online**, cuja página abre dentro da janela, e para perguntar ao GitHub, ao abrir, se há uma versão mais recente. Não é enviado nada sobre ti nem sobre as tuas músicas.
+Tudo funciona sem internet. Só é usada quando carregas em **Procurar Vídeo**, **Ver Vídeo**, **Procurar Online** ou **Confirmar Online**, cuja página abre dentro da janela, e para perguntar ao GitHub, ao abrir, se há uma versão mais recente. Não é enviado nada sobre ti nem sobre as tuas músicas. Vê a [política de privacidade](https://ismaelmatoso.github.io/docsology-app/privacy.html).
 
 **Se o antivírus parar o programa:** ele ainda não está assinado e alguns (o Avast, por exemplo) retêm cada versão nova enquanto a analisam. Espera que termine, ou junta `%LOCALAPPDATA%\Programs\DOCSology` às exceções. As músicas ficam noutra pasta e não são afetadas.
 

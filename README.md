@@ -40,7 +40,7 @@ Open [the page of the program](https://ismaelmatoso.github.io/docsology-app/) on
 
 **Help** answers the common questions and has a **Guided Visit** with example songs.
 
-Everything works without internet. It is used only when you press **Search Video**, **Watch Video**, **Search Online** or **Check Online**, whose page opens inside the window, and to ask GitHub, on opening, whether there is a newer version. Nothing about you or your songs is sent.
+Everything works without internet. It is used only when you press **Search Video**, **Watch Video**, **Search Online** or **Check Online**, whose page opens inside the window, and to ask GitHub, on opening, whether there is a newer version. Nothing about you or your songs is sent. See the [privacy policy](https://ismaelmatoso.github.io/docsology-app/privacy.html).
 
 **If an antivirus stops the program:** it is not signed yet, so some of them (Avast, for one) hold each new version while they analyse it. Wait for that to finish, or add `%LOCALAPPDATA%\Programs\DOCSology` to its exceptions. Songs are kept elsewhere and are not affected.
 

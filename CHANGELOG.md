@@ -2,6 +2,9 @@
 
 The bullets under each version are shown inside the app after an update.
 
+## 0.12.1
+- The site has a page about the program, a privacy policy and terms of use.
+
 ## 0.12.0
 - **Raise or lower the key of one part only**: click its name, then “Half a Tone Up” or “Half a Tone Down”.
 - A part written by name alone, such as a last, higher chorus, says how far it goes: “Chorus (+1 tone)”. Worship Mode, practice and exports show the right chords.

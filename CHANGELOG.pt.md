@@ -2,6 +2,9 @@
 
 Os pontos de cada versão aparecem dentro da app depois de atualizar.
 
+## 0.12.1
+- O site tem uma página sobre o programa, uma política de privacidade e termos de utilização.
+
 ## 0.12.0
 - **Subir ou descer o tom de uma só parte**: clica no nome dela e em «Subir Meio Tom» ou «Descer Meio Tom».
 - Numa parte escrita só com o nome, como um último refrão mais alto, aparece quanto sobe: «Refrão (+1 tom)». O Modo Culto, o treino e a exportação mostram os acordes certos.
