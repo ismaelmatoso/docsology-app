@@ -2,6 +2,9 @@
 
 The bullets under each version are shown inside the app after an update.
 
+## 0.12.2
+- The page of the project says at a glance what the program does, in Portuguese and in English, with new pictures.
+
 ## 0.12.1
 - The site has a page about the program, a privacy policy and terms of use.
 

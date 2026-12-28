@@ -2,6 +2,9 @@
 
 Os pontos de cada versão aparecem dentro da app depois de atualizar.
 
+## 0.12.2
+- A página do projeto mostra logo o que o programa faz, em português e em inglês, com imagens novas.
+
 ## 0.12.1
 - O site tem uma página sobre o programa, uma política de privacidade e termos de utilização.
 

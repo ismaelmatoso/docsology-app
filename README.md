@@ -1,52 +1,132 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg"><img alt="DOCSology" src="docs/logo-light.svg" width="360"></picture>
+<p align="center"><img src="docs/pt/banner.svg" alt="DOCSology: cada música numa página, cada cifra na sua sílaba" width="100%"></p>
 
-*[Português](README.pt.md)*
+<p align="center"><b>Português</b> · <a href="README.en.md">English</a></p>
 
-Church songbooks with chords: import the document you already have, fix what needs fixing, change keys, and get every song on one page. Free of any church's content: it starts empty.
+<p align="center">
+<a href="https://github.com/ismaelmatoso/docsology-app/releases/latest"><img alt="versão" src="https://img.shields.io/github/v/release/ismaelmatoso/docsology-app?style=flat-square&label=vers%C3%A3o&color=0C6874"></a>
+<a href="https://github.com/ismaelmatoso/docsology-app/releases/latest"><img alt="Windows 10+" src="https://img.shields.io/badge/Windows-10%2B-2B7A8B?style=flat-square"></a>
+<a href="https://ismaelmatoso.github.io/docsology-app/"><img alt="Telemóvel e tablet" src="https://img.shields.io/badge/Telem%C3%B3vel%20e%20tablet-no%20navegador-2B7A8B?style=flat-square"></a>
+<img alt="funciona sem internet" src="https://img.shields.io/badge/funciona%20sem%20internet-3F6B57?style=flat-square">
+<img alt="sem contas nem anúncios" src="https://img.shields.io/badge/sem%20contas%20nem%20an%C3%BAncios-3F6B57?style=flat-square">
+<a href="LICENSE"><img alt="AGPL-3.0" src="https://img.shields.io/badge/licen%C3%A7a-AGPL--3.0-5B6770?style=flat-square"></a>
+<a href="https://ko-fi.com/ismaelmatoso"><img alt="Ko-fi" src="https://img.shields.io/badge/Ko--fi-Apoiar-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white"></a>
+</p>
 
-![Editor](docs/en/editor.png)
-![Hymnals](docs/en/hymnals.png)
-![Print](docs/en/print.png)
-![Export](docs/en/export.png)
-![Study](docs/en/study.png)
-![Worship Mode](docs/en/worship.png)
+O **DOCSology** é um programa gratuito para repertórios de igreja com cifras. Dás-lhe o documento Word que já tens, com anos de músicas, tons e formatações diferentes, e ele separa as músicas, põe cada cifra sobre a sua sílaba, aponta o que está mal e arruma cada uma numa só página.
 
-## Install
-Download the newest `DOCSology-…-Setup.exe` from the [releases](https://github.com/ismaelmatoso/docsology-app/releases/latest) and open it (Windows 10 or later, 64 bits). It asks for no administrator rights. If Windows says it does not know the program, press **More info** and **Run anyway**: it is not signed yet.
+Depois mudas o tom com um clique, imprimes um livrinho, levas a letra para a projeção, ensaias em casa e tocas a partir do ecrã. Começa vazio: cada igreja traz as suas músicas.
 
-From then on it updates itself: a new version is fetched in the background and comes in the next time you open it. **Help** has a button to look now and a switch to turn this off.
+<p align="center"><a href="https://github.com/ismaelmatoso/docsology-app/releases/latest"><b>Descarregar para Windows</b></a> &nbsp;·&nbsp; <a href="https://ismaelmatoso.github.io/docsology-app/"><b>Abrir no Telemóvel ou Tablet</b></a></p>
 
-## On a Phone or Tablet
-Open [the page of the program](https://ismaelmatoso.github.io/docsology-app/) once and add it to the home screen (**Share**, **Add to Home Screen** on an iPhone or iPad; **⋮**, **Add to Home screen** on Android). Then open your `.dxgy` in **File**. It works without internet from then on, and the songs stay on that device.
+<img src="docs/pt/editor.png" alt="O editor: a lista, a página da música e as ferramentas de tom e revisão" width="100%">
 
-## Use
-1. **Import** a `.docx` where each song name uses the *Heading 1* style, a PDF with text, a chord sheet or ChordPro file (`.txt`, `.cho`), or songs from another program: Holyrics (`.json`, `.mufl`), OpenLP, OpenSong, EasiSlides, VideoPsalm, Datasoul, SongSelect (`.usr`) or EasyWorship (`.txt`).
-2. Compare the file with *In the App*, choose the songs, then import. To add one copied from a site, use **Paste Lyrics or Chords**.
-3. Work through **To Review**. **Apply All** makes the safe fixes; the unsure ones wait for you. When a chorus is written out several times without a name, the app asks whether it is the chorus. Spelling is checked offline, in British or American English and in Portuguese from Portugal or Brazil; **Spelt Right** teaches it a word.
-4. Drag chords, or click one and use the arrows. Click anything at the top of the page, or a section name, to edit it; there you also change what the part is, merge it with its neighbours or split it, and leave comments for the musicians, which are never projected. To repeat a part somewhere, only its name is needed. The bar under the page goes to the previous or next song and changes its size (also Ctrl and the mouse wheel); drag an empty area to move it.
-5. **Hymnals** keeps the hymnals you import (OpenLyrics files or a `.zip` hymn bank). Each hymn shows once, with the other books' versions beside it, and joins the songbook in one click.
-6. **Print** makes the songbook, one song or one theme: A4 with chords, or an A5 booklet with chords or with words only, with a title index and a theme index. **Save PDF** gives the same pages as a file.
-   - The booklet comes out on A4 sheets, on both sides, flipped on the short edge; fold the pile in half.
-   - On A5 a long song may take two facing pages. If it would start on the right, the app says so and offers another number.
-7. **Export** makes a DOCSology copy to back up or share, a Word document with one song per page, a ChordPro file, files for OpenLP, OpenSong, EasiSlides, VideoPsalm, Datasoul or plain text, or a file for **Holyrics**: two lines per slide, or as many as you choose, sections never mixed, chords as comments above each line. The steps to follow in Holyrics are shown after saving.
-8. **Study** shows the chords of a song on guitar, piano or both, on a sheet to print or present. **Practice** plays along: the words go by syllable by syllable at the speed you choose, line by line if you like, and **Mark the Rhythm** teaches it how long each chord lasts. There is a **metronome** and a **tuner** for voice, guitar and piano. The songbook only changes when you press **Keep in the Song**. Names can be C D E or Do Re Mi.
-9. **Select**, under the list, ticks songs to give them themes, print them, export them or delete them.
-10. **File** opens songbooks and says where yours is kept: only inside the program, or in a `.dxgy` file of your own (OneDrive, a USB drive), which then gets every change by itself. It also has the recent ones and the safety copies.
-    - If the file is missing, you go on working and it catches up later. If another computer changed it as well, the app asks which version to keep and saves the other.
-11. **Import** also takes the `.dxgy` of another church: songs you already have are marked, side by side with yours.
-12. **Worship Mode**, under the page, shows a song to play from: one part at a time, as large as it fits, or the whole song. Arrows, a page-turning pedal or a swipe move along; the metronome and the tuner are there too.
-13. **Undo** and **Redo** go back and forth.
-14. **Colours and Type** changes the colours, the typeface (any one installed on the computer) and the frame around choruses and bridges. The last two buttons at the top change the appearance and the language.
+## Para Quem É
 
-**Help** answers the common questions and has a **Guided Visit** with example songs.
+| | Com o DOCSology… |
+|---|---|
+| 🎸 **Quem toca** | vê a música no seu tom, com capo ou acordes simples, e os desenhos para guitarra e piano |
+| 🎤 **Quem canta** | tem a letra limpa, revista e sempre igual à dos outros, no papel ou no telemóvel |
+| 📽️ **Quem projeta** | leva tudo para o Holyrics, OpenLP e outros, já dividido em slides, sem copiar e colar |
+| 📚 **Quem organiza** | deixa de lutar com o Word: índices, temas, números e páginas fazem-se sozinhos |
 
-Everything works without internet. It is used only when you press **Search Video**, **Watch Video**, **Search Online** or **Check Online**, whose page opens inside the window, and to ask GitHub, on opening, whether there is a newer version. Nothing about you or your songs is sent. See the [privacy policy](https://ismaelmatoso.github.io/docsology-app/privacy.html).
+## O Que Faz
 
-**If an antivirus stops the program:** it is not signed yet, so some of them (Avast, for one) hold each new version while they analyse it. Wait for that to finish, or add `%LOCALAPPDATA%\Programs\DOCSology` to its exceptions. Songs are kept elsewhere and are not affected.
+<table>
+<tr>
+<td width="50%" valign="top"><img src="docs/pt/worship.png" alt="Modo Culto" width="100%"><br><b>Modo Culto</b><br><sub>Uma parte de cada vez, o maior possível. Avança com as setas, um pedal ou o dedo.</sub></td>
+<td width="50%" valign="top"><img src="docs/pt/study.png" alt="Estudar" width="100%"><br><b>Estudar</b><br><sub>Acordes na guitarra e no piano, e um treino em que a letra avança contigo. Com metrónomo e afinador.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="docs/pt/print.png" alt="Imprimir" width="100%"><br><b>Imprimir</b><br><sub>A4 ou livrinho A5 para dobrar, com cifras ou só com a letra, com índice e índice temático.</sub></td>
+<td width="50%" valign="top"><img src="docs/pt/export.png" alt="Exportar" width="100%"><br><b>Exportar</b><br><sub>Holyrics, Word, PDF, ChordPro, OpenLP e mais. As cifras seguem em comentário, só para os músicos.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="docs/pt/hymnals.png" alt="Hinários" width="100%"><br><b>Hinários</b><br><sub>Os hinários que importares ficam à mão, sem internet. Cada hino entra no repertório com um clique.</sub></td>
+<td width="50%" valign="top"><img src="docs/pt/phone.png" alt="No Telemóvel" width="46%"><br><b>No Telemóvel</b><br><sub>A mesma música, ajustada ao ecrã de quem está a tocar.</sub></td>
+</tr>
+</table>
 
-Songbooks are `.dxgy` files. On Windows a double click on one opens it.
+**E também:** corrige ortografia, gramática e maiúsculas reverentes (*Tua*, *Senhor*) em português e inglês · simplifica acordes · guarda comentários para os músicos · muda o tom só de uma parte · tem cores claras, escuras e preto puro.
 
-Work is saved by itself. A dated safety copy is made each day, and whenever songs are deleted: the ten newest stay, and one a day for thirty days.
+```mermaid
+flowchart LR
+  A["Word, PDF, texto,<br/>ChordPro"] --> D(["DOCSology"])
+  B["Holyrics, OpenLP,<br/>SongSelect e outros"] --> D
+  C["Hinários"] --> D
+  D --> E["A4, livrinho A5, PDF"]
+  D --> F["Projeção"]
+  D --> G["Modo Culto<br/>e telemóvel"]
+  D --> H["Ensaio"]
+```
 
-## Licence
-[AGPL-3.0](LICENSE). Fonts, dictionaries and libraries keep their own, in [licenses](licenses). What is new in each version: [CHANGELOG.md](CHANGELOG.md).
+## Instalar
+
+**No computador** (Windows 10 ou mais recente, 64 bits)
+
+1. Descarrega o `DOCSology-…-Setup.exe` da [versão mais recente](https://github.com/ismaelmatoso/docsology-app/releases/latest) e abre-o. Não pede direitos de administrador.
+2. Se o Windows disser que não conhece o programa, carrega em **Mais informações** e **Executar mesmo assim**: ainda não está assinado.
+3. A partir daí atualiza-se sozinho: a versão nova entra da próxima vez que o abrires. Na **Ajuda** podes procurar já ou desligar isto.
+
+**No telemóvel ou tablet**, para tocar e consultar
+
+1. Abre [a página do programa](https://ismaelmatoso.github.io/docsology-app/) e junta-a ao ecrã inicial: **Partilhar**, **Adicionar ao Ecrã Principal** no iPhone ou iPad; **⋮**, **Adicionar ao ecrã principal** no Android.
+2. Em **Ficheiro**, abre o teu `.dxgy`. A partir daí funciona sem internet, e as músicas ficam só nesse aparelho.
+
+<details>
+<summary><b>O antivírus travou o programa?</b></summary>
+<br>
+
+Como ainda não está assinado, alguns (o Avast, por exemplo) seguram cada versão nova enquanto a analisam. Espera que acabe, ou junta `%LOCALAPPDATA%\Programs\DOCSology` às exceções. As músicas estão noutro sítio e não são afetadas.
+
+</details>
+
+## Começar
+
+1. Carrega em **Importar** e escolhe o teu documento. No Word, o nome de cada música deve usar o estilo *Título 1*.
+2. Percorre **Por Rever**: **Aplicar Tudo** faz as correções certas e as dúvidas esperam por ti.
+3. Muda o tom, imprime, exporta ou abre o **Modo Culto**.
+
+Ainda não tens nada para importar? A **Ajuda** tem uma **Visita Guiada** com músicas de exemplo.
+
+<details>
+<summary><b>Guia Completo, Função a Função</b></summary>
+<br>
+
+1. **Importar** um `.docx` em que o nome de cada música use o estilo *Título 1*, um PDF com texto, uma cifra em texto ou ChordPro (`.txt`, `.cho`), ou músicas de outro programa: Holyrics (`.json`, `.mufl`), OpenLP, OpenSong, EasiSlides, VideoPsalm, Datasoul, SongSelect (`.usr`) ou EasyWorship (`.txt`).
+2. Compara o ficheiro com *Na App*, escolhe as músicas e importa. Para juntar uma copiada de um site, usa **Colar Letra ou Cifra**.
+3. Percorre **Por Rever**. **Aplicar Tudo** faz as correções certas; as dúvidas esperam por ti. Se um refrão estiver escrito várias vezes sem nome, a app pergunta se é o refrão. A ortografia e a gramática são verificadas sem internet, em português de Portugal ou do Brasil e em inglês britânico ou americano; **Está Bem Escrita** ensina-lhe uma palavra.
+4. Arrasta as cifras, ou clica numa e usa as setas. Clica em qualquer dado no topo da página, ou no nome de uma secção, para o editar; aí também mudas o tipo da parte, a fundes com as vizinhas ou a divides, e deixas comentários para os músicos, que nunca são projetados. Para repetir uma parte noutro sítio, basta o nome dela. A barra por baixo da página passa à música anterior ou seguinte e muda o tamanho (também com Ctrl e a roda do rato); arrasta uma zona vazia para a mover.
+5. **Hinários** guarda os hinários que importares (ficheiros OpenLyrics ou um banco de hinos `.zip`). Cada hino aparece uma vez, com as versões dos outros livros ao lado, e entra no repertório com um clique.
+6. **Imprimir** faz o repertório, uma música ou um tema: A4 com cifras, ou um livrinho A5 com cifras ou só com a letra, com índice e índice temático. **Guardar PDF** dá as mesmas páginas num ficheiro.
+   - O livrinho sai em folhas A4, dos dois lados, viradas pela margem curta; depois é só dobrar o monte ao meio.
+   - Em A5, uma música comprida pode ocupar duas páginas lado a lado. Se começasse à direita, a app avisa e propõe outro número.
+7. **Exportar** cria uma cópia DOCSology para segurança ou partilha, um documento Word com uma música por página, um ficheiro ChordPro, ficheiros para o OpenLP, OpenSong, EasiSlides, VideoPsalm, Datasoul ou em texto, ou um ficheiro para o **Holyrics**: duas linhas por slide, ou as que escolheres, sem nunca misturar secções, com as cifras em comentário por cima de cada linha. Depois de guardar, aparecem os passos a seguir no Holyrics.
+8. **Estudar** mostra os acordes da música na guitarra, no piano ou em ambos, numa folha para imprimir ou apresentar. O **Treino** toca contigo: a letra avança sílaba a sílaba à velocidade que escolheres, linha a linha se quiseres, e **Marcar o Ritmo** ensina-lhe quanto dura cada acorde. Há **metrónomo** e **afinador** para voz, guitarra e piano. O repertório só muda se carregares em **Guardar na Música**. Os nomes podem ser C D E ou Dó Ré Mi.
+9. **Selecionar**, por baixo da lista, marca músicas para lhes dar temas, imprimir, exportar ou apagar.
+10. **Ficheiro** abre repertórios e diz onde está guardado o teu: só dentro do programa, ou num ficheiro `.dxgy` teu (no OneDrive, numa pen), que passa a receber cada alteração sozinho. Tem também os recentes e as cópias de segurança.
+    - Se o ficheiro faltar, continuas a trabalhar e ele é atualizado quando voltar. Se outro computador também o tiver alterado, a app pergunta com que versão ficas e guarda a outra.
+11. **Importar** também aceita o `.dxgy` de outra igreja: as músicas que já tens aparecem marcadas, lado a lado com as tuas.
+12. **Modo Culto**, por baixo da página, mostra a música para tocar a partir do ecrã: uma parte de cada vez, o maior possível, ou a música inteira. Avanças com as setas, um pedal ou o dedo; o metrónomo e o afinador também lá estão.
+13. **Anular** e **Refazer** andam para trás e para a frente.
+14. **Cores e Letra** muda as cores, o tipo de letra (qualquer um instalado no computador) e a moldura à volta dos refrões e pontes. Os dois últimos botões do topo mudam o aspeto e o idioma.
+
+</details>
+
+## As Tuas Músicas São Tuas
+
+* **Ficam contigo.** O repertório está no teu computador, dentro do programa ou num ficheiro `.dxgy` onde quiseres. No Windows, dois cliques abrem-no.
+* **Guardam-se sozinhas.** Há uma cópia de segurança por dia e outra sempre que apagas músicas: ficam as dez mais recentes, e uma por dia durante trinta dias.
+* **Sem internet, tudo funciona.** Só é usada quando carregas em **Procurar Vídeo**, **Ver Vídeo**, **Procurar Online** ou **Confirmar Online**, e para perguntar ao GitHub, ao abrir, se há uma versão mais recente.
+* **Nada é enviado** sobre ti nem sobre as tuas músicas. Vê a [política de privacidade](https://ismaelmatoso.github.io/docsology-app/privacy.html) e os [termos](https://ismaelmatoso.github.io/docsology-app/terms.html).
+
+Encontraste um erro ou falta-te alguma coisa? [Escreve aqui](https://github.com/ismaelmatoso/docsology-app/issues). O que mudou em cada versão está em [CHANGELOG.pt.md](CHANGELOG.pt.md).
+
+## Licença
+
+[AGPL-3.0](LICENSE): livre para usar, estudar e partilhar; as versões modificadas têm de continuar abertas. Os tipos de letra, dicionários e bibliotecas mantêm as suas licenças, em [licenses](licenses). As músicas das imagens foram escritas para este projeto.
+
+## Apoiar o Projeto
+
+O DOCSology é gratuito e não tem anúncios. Se poupar horas de Word ao teu grupo de louvor, podes ajudar com um café. É opcional: tudo funciona igual sem isso.
+
+<p align="center"><a href="https://ko-fi.com/ismaelmatoso"><b>☕ ko-fi.com/ismaelmatoso</b></a></p>
