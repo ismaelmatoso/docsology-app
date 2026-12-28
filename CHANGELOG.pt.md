@@ -2,6 +2,9 @@
 
 Os pontos de cada versão aparecem dentro da app depois de atualizar.
 
+## 0.13.1
+- A Ajuda diz quando um repertório em grupo usa a internet.
+
 ## 0.13.0
 - **Repertório em grupo**: o mesmo repertório em todos os aparelhos do grupo de louvor. Em «Ficheiro», «Partilhar com um Grupo», cria um grupo com a conta Google da igreja e convida cada pessoa com um link ou um código QR.
 - Três níveis: o utilizador vê e treina, sem conta Google; o gestor muda músicas e convida utilizadores; o admin faz tudo.

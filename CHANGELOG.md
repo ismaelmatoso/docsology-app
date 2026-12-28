@@ -2,6 +2,9 @@
 
 The bullets under each version are shown inside the app after an update.
 
+## 0.13.1
+- Help says when a shared songbook uses the internet.
+
 ## 0.13.0
 - **Shared songbooks**: the same songbook on every device of the worship team. Under “File”, “Share with a Group”, start a group with the church’s Google account and invite each person with a link or a QR code.
 - Three roles: a user sees and practises, with no Google account; a manager changes songs and invites users; an admin does everything.
