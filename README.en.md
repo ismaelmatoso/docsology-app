@@ -7,7 +7,7 @@
 <a href="https://github.com/ismaelmatoso/docsology-app/releases/latest"><img alt="Windows 10+" src="https://img.shields.io/badge/Windows-10%2B-2B7A8B?style=flat-square"></a>
 <a href="https://ismaelmatoso.github.io/docsology-app/"><img alt="Phone and tablet" src="https://img.shields.io/badge/Phone%20and%20tablet-in%20the%20browser-2B7A8B?style=flat-square"></a>
 <img alt="works offline" src="https://img.shields.io/badge/works%20offline-3F6B57?style=flat-square">
-<img alt="no accounts or ads" src="https://img.shields.io/badge/no%20accounts%20or%20ads-3F6B57?style=flat-square">
+<img alt="free, no ads" src="https://img.shields.io/badge/free%2C%20no%20ads-3F6B57?style=flat-square">
 <a href="LICENSE"><img alt="AGPL-3.0" src="https://img.shields.io/badge/licence-AGPL--3.0-5B6770?style=flat-square"></a>
 <a href="https://ko-fi.com/ismaelmatoso"><img alt="Ko-fi" src="https://img.shields.io/badge/Ko--fi-Support-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white"></a>
 </p>
@@ -44,6 +44,9 @@ Then change key with a click, print a booklet, take the words to the projector, 
 <td width="50%" valign="top"><img src="docs/en/hymnals.png" alt="Hymnals" width="100%"><br><b>Hymnals</b><br><sub>The hymnals you import stay at hand, offline. Each hymn enters the songbook with one click.</sub></td>
 <td width="50%" valign="top"><img src="docs/en/phone.png" alt="On a Phone" width="46%"><br><b>On a Phone</b><br><sub>The same song, fitted to the screen of whoever is playing.</sub></td>
 </tr>
+<tr>
+<td colspan="2" valign="top"><img src="docs/en/group.png" alt="Shared Songbook" width="100%"><br><b>Shared Songbook</b><br><sub>The same songbook on every device of the worship team. Invite each person with a link or a QR code and decide who changes songs and who only sees them. It is kept in the church’s Google Drive, encrypted.</sub></td>
+</tr>
 </table>
 
 **And also:** checks spelling, grammar and reverential capitals (*Your*, *Lord*) in Portuguese and English · simplifies chords · keeps comments for the musicians · changes the key of a single part · has light, dark and pure black colours.
@@ -57,6 +60,7 @@ flowchart LR
   D --> F["Projection"]
   D --> G["Worship Mode<br/>and phone"]
   D --> H["Practice"]
+  D <--> I["Worship team"]
 ```
 
 ## Install
@@ -70,7 +74,7 @@ flowchart LR
 **On a phone or tablet**, to play and look things up
 
 1. Open [the page of the program](https://ismaelmatoso.github.io/docsology-app/) and add it to the home screen: **Share**, **Add to Home Screen** on iPhone or iPad; **⋮**, **Add to Home screen** on Android.
-2. In **File**, open your `.dxgy`. From then on it works offline, and the songs stay on that device only.
+2. In **File**, open your `.dxgy`; or just open the invitation link, if your church has a group. From then on it works offline.
 
 <details>
 <summary><b>Did an antivirus stop the program?</b></summary>
@@ -105,6 +109,8 @@ Nothing to import yet? **Help** has a **Guided Visit** with example songs.
 9. **Select**, under the list, ticks songs to give them themes, print them, export them or delete them.
 10. **File** opens songbooks and says where yours is kept: only inside the program, or in a `.dxgy` file of your own (OneDrive, a USB drive), which then gets every change by itself. It also has the recent ones and the safety copies.
     - If the file is missing, you go on working and it catches up later. If another computer changed it as well, the app asks which version to keep and saves the other.
+    - **Share with a Group** puts the same songbook on every device. Whoever starts it signs in with the church’s Google account and invites each person. A **User** sees, practises and prints, with no Google account. A **Manager** changes songs and invites users. An **Admin** does everything. Phones are for seeing and practising; songs are changed on a computer.
+    - If two people change the same song, the app shows both versions and you choose.
 11. **Import** also takes the `.dxgy` of another church: songs you already have are marked, side by side with yours.
 12. **Worship Mode**, under the page, shows a song to play from: one part at a time, as large as it fits, or the whole song. Arrows, a page-turning pedal or a swipe move along; the metronome and the tuner are there too.
 13. **Undo** and **Redo** go back and forth.
@@ -116,8 +122,8 @@ Nothing to import yet? **Help** has a **Guided Visit** with example songs.
 
 * **They stay with you.** The songbook is on your computer, inside the program or in a `.dxgy` file wherever you like. On Windows a double click opens it.
 * **They save themselves.** There is a safety copy each day and another whenever songs are deleted: the ten newest stay, and one a day for thirty days.
-* **Everything works offline.** The internet is used only when you press **Search Video**, **Watch Video**, **Search Online** or **Check Online**, and to ask GitHub, on opening, whether there is a newer version.
-* **Nothing is sent** about you or your songs. See the [privacy policy](https://ismaelmatoso.github.io/docsology-app/privacy.html) and the [terms](https://ismaelmatoso.github.io/docsology-app/terms.html).
+* **Everything works offline.** The internet is used only when you press **Search Video**, **Watch Video**, **Search Online** or **Check Online**, and to ask GitHub, on opening, whether there is a newer version. In a group, also to sync; with no connection it goes later.
+* **Nothing leaves without you wanting it.** Songs leave the computer only if you share them, and then go encrypted to the Google Drive of whoever started the group. See the [privacy policy](https://ismaelmatoso.github.io/docsology-app/privacy.html) and the [terms](https://ismaelmatoso.github.io/docsology-app/terms.html).
 
 Found a mistake, or is something missing? [Write here](https://github.com/ismaelmatoso/docsology-app/issues). What changed in each version is in [CHANGELOG.md](CHANGELOG.md).
 

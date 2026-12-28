@@ -2,6 +2,11 @@
 
 The bullets under each version are shown inside the app after an update.
 
+## 0.13.0
+- **Shared songbooks**: the same songbook on every device of the worship team. Under “File”, “Share with a Group”, start a group with the church’s Google account and invite each person with a link or a QR code.
+- Three roles: a user sees and practises, with no Google account; a manager changes songs and invites users; an admin does everything.
+- Works offline and syncs by itself later. If two people change the same song, both versions are shown for you to choose.
+
 ## 0.12.2
 - The page of the project says at a glance what the program does, in Portuguese and in English, with new pictures.
 

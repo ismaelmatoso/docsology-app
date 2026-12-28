@@ -2,6 +2,11 @@
 
 Os pontos de cada versão aparecem dentro da app depois de atualizar.
 
+## 0.13.0
+- **Repertório em grupo**: o mesmo repertório em todos os aparelhos do grupo de louvor. Em «Ficheiro», «Partilhar com um Grupo», cria um grupo com a conta Google da igreja e convida cada pessoa com um link ou um código QR.
+- Três níveis: o utilizador vê e treina, sem conta Google; o gestor muda músicas e convida utilizadores; o admin faz tudo.
+- Funciona sem internet e sincroniza sozinho mais tarde. Se duas pessoas mudarem a mesma música, aparecem as duas versões para escolheres.
+
 ## 0.12.2
 - A página do projeto mostra logo o que o programa faz, em português e em inglês, com imagens novas.
 
