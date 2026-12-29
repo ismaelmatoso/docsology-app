@@ -2,6 +2,14 @@
 
 Os pontos de cada versão aparecem dentro da app depois de atualizar.
 
+## 0.14.0
+- **Passar o Controlo**: quem é responsável pelo grupo passa-o a outra pessoa, que aceita e fica no seu lugar.
+- **Mudar de Conta Google**: o repertório vai para o Drive de outra conta e o grupo segue-o sozinho.
+- **Convites novos**: um link com prazo, que serve para várias pessoas. Cada uma escreve o seu nome e só entra depois de aceitares o pedido.
+- Um utilizador passa a gestor ou admin sem convite novo.
+- «Usar Noutro Aparelho»: o teu lugar no grupo noutro computador ou telemóvel, e a forma de o recuperares se um avariar.
+- Os links do grupo abrem diretamente no programa.
+
 ## 0.13.1
 - A Ajuda diz quando um repertório em grupo usa a internet.
 

@@ -2,6 +2,14 @@
 
 The bullets under each version are shown inside the app after an update.
 
+## 0.14.0
+- **Pass On Control**: the owner of a group hands it to someone else, who accepts and takes that place.
+- **Change Google Account**: the songbook goes to the Drive of another account and the group follows by itself.
+- **New invitations**: a link with an end date, good for several people. Each writes their own name and is in only once you accept the request.
+- A user becomes a manager or an admin without a new invitation.
+- “Use on Another Device”: your place in the group on another computer or phone, and the way to get it back if one breaks.
+- Links of a group open directly in the app.
+
 ## 0.13.1
 - Help says when a shared songbook uses the internet.
 

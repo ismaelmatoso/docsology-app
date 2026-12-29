@@ -45,7 +45,7 @@ Depois mudas o tom com um clique, imprimes um livrinho, levas a letra para a pro
 <td width="50%" valign="top"><img src="docs/pt/phone.png" alt="No Telemóvel" width="46%"><br><b>No Telemóvel</b><br><sub>A mesma música, ajustada ao ecrã de quem está a tocar.</sub></td>
 </tr>
 <tr>
-<td colspan="2" valign="top"><img src="docs/pt/group.png" alt="Repertório em Grupo" width="100%"><br><b>Repertório em Grupo</b><br><sub>O mesmo repertório em todos os aparelhos do grupo de louvor. Convidas cada pessoa com um link ou um código QR e decides quem muda músicas e quem só as vê. Fica no Google Drive da igreja, cifrado.</sub></td>
+<td colspan="2" valign="top"><img src="docs/pt/group.png" alt="Repertório em Grupo" width="100%"><br><b>Repertório em Grupo</b><br><sub>O mesmo repertório em todos os aparelhos do grupo de louvor. Convidas com um link ou um código QR, aprovas cada pessoa e decides quem muda músicas e quem só as vê. Fica no Google Drive da igreja, cifrado.</sub></td>
 </tr>
 </table>
 
@@ -74,7 +74,7 @@ flowchart LR
 **No telemóvel ou tablet**, para tocar e consultar
 
 1. Abre [a página do programa](https://ismaelmatoso.github.io/docsology-app/) e junta-a ao ecrã inicial: **Partilhar**, **Adicionar ao Ecrã Principal** no iPhone ou iPad; **⋮**, **Adicionar ao ecrã principal** no Android.
-2. Em **Ficheiro**, abre o teu `.dxgy`; ou abre só o link do convite, se a tua igreja tiver um grupo. A partir daí funciona sem internet.
+2. Em **Ficheiro**, abre o teu `.dxgy`; ou abre o link do convite, se a tua igreja tiver um grupo. A partir daí funciona sem internet.
 
 <details>
 <summary><b>O antivírus travou o programa?</b></summary>
@@ -109,7 +109,8 @@ Ainda não tens nada para importar? A **Ajuda** tem uma **Visita Guiada** com m�
 9. **Selecionar**, por baixo da lista, marca músicas para lhes dar temas, imprimir, exportar ou apagar.
 10. **Ficheiro** abre repertórios e diz onde está guardado o teu: só dentro do programa, ou num ficheiro `.dxgy` teu (no OneDrive, numa pen), que passa a receber cada alteração sozinho. Tem também os recentes e as cópias de segurança.
     - Se o ficheiro faltar, continuas a trabalhar e ele é atualizado quando voltar. Se outro computador também o tiver alterado, a app pergunta com que versão ficas e guarda a outra.
-    - **Partilhar com um Grupo** põe o mesmo repertório em todos os aparelhos. Quem o cria entra com a conta Google da igreja e convida cada pessoa. O **Utilizador** vê, treina e imprime, sem conta Google. O **Gestor** muda músicas e convida utilizadores. O **Admin** faz tudo. No telemóvel vê-se e treina-se; as músicas mudam-se no computador.
+    - **Partilhar com um Grupo** põe o mesmo repertório em todos os aparelhos. Quem o cria entra com a conta Google da igreja e envia um convite com prazo. Quem o recebe escreve o seu nome e devolve um pedido; só entra depois de aceite. O **Utilizador** vê, treina e imprime, sem conta Google. O **Gestor** muda músicas e convida utilizadores. O **Admin** faz tudo. No telemóvel vê-se e treina-se; as músicas mudam-se no computador.
+    - Nada fica preso a uma pessoa: **Passar o Controlo** dá o grupo a um novo responsável e **Mudar de Conta Google** leva o ficheiro para outra conta, sem ninguém ter de entrar de novo no grupo.
     - Se duas pessoas mudarem a mesma música, a app mostra as duas versões e tu escolhes.
 11. **Importar** também aceita o `.dxgy` de outra igreja: as músicas que já tens aparecem marcadas, lado a lado com as tuas.
 12. **Modo Culto**, por baixo da página, mostra a música para tocar a partir do ecrã: uma parte de cada vez, o maior possível, ou a música inteira. Avanças com as setas, um pedal ou o dedo; o metrónomo e o afinador também lá estão.

@@ -45,7 +45,7 @@ Then change key with a click, print a booklet, take the words to the projector, 
 <td width="50%" valign="top"><img src="docs/en/phone.png" alt="On a Phone" width="46%"><br><b>On a Phone</b><br><sub>The same song, fitted to the screen of whoever is playing.</sub></td>
 </tr>
 <tr>
-<td colspan="2" valign="top"><img src="docs/en/group.png" alt="Shared Songbook" width="100%"><br><b>Shared Songbook</b><br><sub>The same songbook on every device of the worship team. Invite each person with a link or a QR code and decide who changes songs and who only sees them. It is kept in the church’s Google Drive, encrypted.</sub></td>
+<td colspan="2" valign="top"><img src="docs/en/group.png" alt="Shared Songbook" width="100%"><br><b>Shared Songbook</b><br><sub>The same songbook on every device of the worship team. Invite with a link or a QR code, approve each person and decide who changes songs and who only sees them. It is kept in the church’s Google Drive, encrypted.</sub></td>
 </tr>
 </table>
 
@@ -74,7 +74,7 @@ flowchart LR
 **On a phone or tablet**, to play and look things up
 
 1. Open [the page of the program](https://ismaelmatoso.github.io/docsology-app/) and add it to the home screen: **Share**, **Add to Home Screen** on iPhone or iPad; **⋮**, **Add to Home screen** on Android.
-2. In **File**, open your `.dxgy`; or just open the invitation link, if your church has a group. From then on it works offline.
+2. In **File**, open your `.dxgy`; or open the invitation link, if your church has a group. From then on it works offline.
 
 <details>
 <summary><b>Did an antivirus stop the program?</b></summary>
@@ -109,7 +109,8 @@ Nothing to import yet? **Help** has a **Guided Visit** with example songs.
 9. **Select**, under the list, ticks songs to give them themes, print them, export them or delete them.
 10. **File** opens songbooks and says where yours is kept: only inside the program, or in a `.dxgy` file of your own (OneDrive, a USB drive), which then gets every change by itself. It also has the recent ones and the safety copies.
     - If the file is missing, you go on working and it catches up later. If another computer changed it as well, the app asks which version to keep and saves the other.
-    - **Share with a Group** puts the same songbook on every device. Whoever starts it signs in with the church’s Google account and invites each person. A **User** sees, practises and prints, with no Google account. A **Manager** changes songs and invites users. An **Admin** does everything. Phones are for seeing and practising; songs are changed on a computer.
+    - **Share with a Group** puts the same songbook on every device. Whoever starts it signs in with the church’s Google account and sends an invitation with an end date. Whoever gets it writes their name and sends back a request, and is in only once it is accepted. A **User** sees, practises and prints, with no Google account. A **Manager** changes songs and invites users. An **Admin** does everything. Phones are for seeing and practising; songs are changed on a computer.
+    - Nothing is tied to one person: **Pass On Control** gives the group to a new owner and **Change Google Account** takes the file to another account, with nobody having to join again.
     - If two people change the same song, the app shows both versions and you choose.
 11. **Import** also takes the `.dxgy` of another church: songs you already have are marked, side by side with yours.
 12. **Worship Mode**, under the page, shows a song to play from: one part at a time, as large as it fits, or the whole song. Arrows, a page-turning pedal or a swipe move along; the metronome and the tuner are there too.
