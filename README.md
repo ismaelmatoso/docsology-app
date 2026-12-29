@@ -111,6 +111,7 @@ Ainda não tens nada para importar? A **Ajuda** tem uma **Visita Guiada** com m�
     - Se o ficheiro faltar, continuas a trabalhar e ele é atualizado quando voltar. Se outro computador também o tiver alterado, a app pergunta com que versão ficas e guarda a outra.
     - **Partilhar com um Grupo** põe o mesmo repertório em todos os aparelhos. Quem o cria entra com a conta Google da igreja e envia um convite com prazo. Quem o recebe escreve o seu nome e devolve um pedido; só entra depois de aceite. O **Utilizador** vê, treina e imprime, sem conta Google. O **Gestor** muda músicas e convida utilizadores. O **Admin** faz tudo. No telemóvel vê-se e treina-se; as músicas mudam-se no computador.
     - Nada fica preso a uma pessoa: **Passar o Controlo** dá o grupo a um novo responsável e **Mudar de Conta Google** leva o ficheiro para outra conta, sem ninguém ter de entrar de novo no grupo.
+    - **Trocar de Perfil** guarda vários perfis no mesmo aparelho. Se o computador se perder, **Recuperar com a Conta Google** devolve o lugar a responsáveis, admins e gestores.
     - Se duas pessoas mudarem a mesma música, a app mostra as duas versões e tu escolhes.
 11. **Importar** também aceita o `.dxgy` de outra igreja: as músicas que já tens aparecem marcadas, lado a lado com as tuas.
 12. **Modo Culto**, por baixo da página, mostra a música para tocar a partir do ecrã: uma parte de cada vez, o maior possível, ou a música inteira. Avanças com as setas, um pedal ou o dedo; o metrónomo e o afinador também lá estão.

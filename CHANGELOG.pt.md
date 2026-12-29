@@ -2,6 +2,12 @@
 
 Os pontos de cada versão aparecem dentro da app depois de atualizar.
 
+## 0.15.0
+- **Trocar de Perfil**: entrar no grupo com outro convite já não apaga o perfil anterior. Ficam todos guardados no aparelho e mudas de um para outro com um clique.
+- **Recuperar com a Conta Google**: responsáveis, admins e gestores voltam ao seu lugar no grupo, em qualquer computador, só com a conta Google que usavam.
+- Sair de um grupo tira só o perfil em uso; os outros ficam.
+- Com mais do que um perfil, o nome de quem está em uso aparece por cima da lista das músicas.
+
 ## 0.14.1
 - **Passar o Controlo** só aparece para um Admin e já não promove ninguém a Admin sozinho.
 - Quem deixa de ser Admin já não pode aceitar o controlo do grupo.

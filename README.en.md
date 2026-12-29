@@ -111,6 +111,7 @@ Nothing to import yet? **Help** has a **Guided Visit** with example songs.
     - If the file is missing, you go on working and it catches up later. If another computer changed it as well, the app asks which version to keep and saves the other.
     - **Share with a Group** puts the same songbook on every device. Whoever starts it signs in with the church’s Google account and sends an invitation with an end date. Whoever gets it writes their name and sends back a request, and is in only once it is accepted. A **User** sees, practises and prints, with no Google account. A **Manager** changes songs and invites users. An **Admin** does everything. Phones are for seeing and practising; songs are changed on a computer.
     - Nothing is tied to one person: **Pass On Control** gives the group to a new owner and **Change Google Account** takes the file to another account, with nobody having to join again.
+    - **Switch Profile** keeps several profiles on one device. If the computer is lost, **Recover with the Google Account** gives owners, admins and managers their place back.
     - If two people change the same song, the app shows both versions and you choose.
 11. **Import** also takes the `.dxgy` of another church: songs you already have are marked, side by side with yours.
 12. **Worship Mode**, under the page, shows a song to play from: one part at a time, as large as it fits, or the whole song. Arrows, a page-turning pedal or a swipe move along; the metronome and the tuner are there too.

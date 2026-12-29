@@ -2,6 +2,12 @@
 
 The bullets under each version are shown inside the app after an update.
 
+## 0.15.0
+- **Switch Profile**: coming into the group with another invitation no longer erases the earlier profile. All of them stay on the device, one click away from each other.
+- **Recover with the Google Account**: owners, admins and managers come back to their place in the group, on any computer, with nothing but the Google account they used.
+- Leaving a group takes away only the profile in use; the others stay.
+- With more than one profile, the name of the one in use is shown above the list of songs.
+
 ## 0.14.1
 - **Pass On Control** is offered only for an Admin, and no longer raises anyone to Admin by itself.
 - Whoever stops being an Admin can no longer accept control of the group.
