@@ -2,6 +2,10 @@
 
 The bullets under each version are shown inside the app after an update.
 
+## 0.14.1
+- **Pass On Control** is offered only for an Admin, and no longer raises anyone to Admin by itself.
+- Whoever stops being an Admin can no longer accept control of the group.
+
 ## 0.14.0
 - **Pass On Control**: the owner of a group hands it to someone else, who accepts and takes that place.
 - **Change Google Account**: the songbook goes to the Drive of another account and the group follows by itself.

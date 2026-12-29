@@ -2,6 +2,10 @@
 
 Os pontos de cada versão aparecem dentro da app depois de atualizar.
 
+## 0.14.1
+- **Passar o Controlo** só aparece para um Admin e já não promove ninguém a Admin sozinho.
+- Quem deixa de ser Admin já não pode aceitar o controlo do grupo.
+
 ## 0.14.0
 - **Passar o Controlo**: quem é responsável pelo grupo passa-o a outra pessoa, que aceita e fica no seu lugar.
 - **Mudar de Conta Google**: o repertório vai para o Drive de outra conta e o grupo segue-o sozinho.
